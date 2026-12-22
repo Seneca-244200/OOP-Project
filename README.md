@@ -67,7 +67,16 @@ These weights total **100% of the project**, not 100% of the course.
 
 - Missing any of MS1–MS4 at the cutoff makes the entire project incomplete and earns zero overall.
 - At least one MS5 part must also be submitted by the cutoff for the project to be eligible for marking.
-- The cutoff takes precedence over any other submission window.
+- The cutoff takes precedence over any other regular submission window.
+
+### INC Submission Deadline: January 6, 2027
+
+If you receive an **INC (Incomplete)** because you did not submit a gradable project by the December 6 cutoff, you must make a **fresh submission of all ten assessments** by **January 6, 2027**:
+
+- MS1–MS4: m1, m2, m3 and m4
+- MS5: m51, m52, m53, m54, m55 and m56
+
+Submit every assessment again, even if you submitted some of them previously. Commit and push your current work to your Assignment Zero repository on GitHub, then pull it on Matrix and use the submitter for each assessment.
 
 ---
 
